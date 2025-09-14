@@ -1,0 +1,88 @@
+# Pythone compilation files
+_pycache_/
+*.py[cod]
+*$py.class
+
+# Venvs
+.venv/
+venv/
+ENV/
+env/
+.conda/
+
+# Local config files
+*.env
+*.local
+*.config
+
+# Log files
+logs/
+*.log
+*.sqlite3
+*.db
+
+# Output directories
+dist/
+build/
+develop-eggs/
+.eggs/
+*.egg-info/
+.installed.cfg
+*.egg
+outputs/
+
+# Cache & temp
+*.bak
+*.swp
+*.tmp
+*.temp
+*.cache/
+.ipynb_checkpoints/
+.mypy_cache/
+.pytest_cache/
+.pyre/
+.dmypy.json
+dmypy.json
+_pypackages_/
+__pycache__/
+
+# IDEs 
+.vscode/
+.idea/
+*.iml
+
+# Test and cover-up
+htmlcov/
+.tox/
+.coverage
+.coverage.*
+.cache
+nosetests.xml
+coverage.xml
+*.cover
+*.py,cover
+*.hypothesis/
+
+# Auto-generated docs
+docs/_build/
+site/
+
+# pip distributions
+pip-wheel-metadata/
+
+# Jupyter files
+*.ipynb_checkpoints
+
+# SO files
+.DS_Store
+Thumbs.db
+
+# Parquets
+*.parquet
+
+# Other files
+*.csv
+
+# Text files
+data/
+artifacts/
